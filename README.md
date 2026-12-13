@@ -23,7 +23,7 @@ Halo, saya **Alvan**, lulusan **S1 Ilmu Komputer (Sistem Cerdas), Universitas Bu
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,react,vite,js,php,firebase,supabase,mysql,git&perline=11" alt="Teknologi yang saya gunakan" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,react,vite,js,php,firebase,supabase,mysql,git,unity&perline=12" alt="Teknologi yang saya gunakan" />
 
 </div>
 
