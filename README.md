@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:132F4C,100:D1A33A&height=190&section=header&text=PLAYER%20ALVAN&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=%E2%9A%94%EF%B8%8F%20IT%20Support%20%7C%20Developer%20Aplikasi%20%E2%9A%94%EF%B8%8F&descSize=20&descAlignY=62" alt="Header Alvan" />
+<img src="assets/banner.svg" alt="Player Alvan - IT Support dan Developer Aplikasi" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=D1A33A&center=true&vCenter=true&width=600&lines=Press+START+to+continue...;Class%3A+App+Developer+%26+IT+Support;Level%3A+S1+Ilmu+Komputer+(Sistem+Cerdas);Quest%3A+Membangun+aplikasi+mobile+dan+web;Status%3A+Siap+bergabung+di+party+Anda!)](https://github.com/alfansatoruu)
 
@@ -86,4 +86,21 @@ Halo, saya **Alvan**, lulusan **S1 Ilmu Komputer (Sistem Cerdas)**. Perjalanan s
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D1A33A,100:132F4C&height=100&section=footer" alt="Footer" width="100%" />
+---
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/alfansatoruu/alfansatoruu/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/alfansatoruu/alfansatoruu/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/alfansatoruu/alfansatoruu/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
