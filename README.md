@@ -1,3 +1,19 @@
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/vickyhubhai/vickyhubhai/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/vickyhubhai/vickyhubhai/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/vickyhubhai/vickyhubhai/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:132F4C,100:D1A33A&height=190&section=header&text=Alvan&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=IT%20Support%20%7C%20Developer%20Aplikasi&descSize=20&descAlignY=62" alt="Header Alvan" />
