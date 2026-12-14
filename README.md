@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Player Alvan - IT Support dan Developer Aplikasi" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=D1A33A&center=true&vCenter=true&width=600&lines=Press+START+to+continue...;Class%3A+App+Developer+%26+IT+Support;Level%3A+S1+Ilmu+Komputer+(Sistem+Cerdas);Quest%3A+Membangun+aplikasi+mobile+dan+web;Status%3A+Siap+bergabung+di+party+Anda!)](https://github.com/alfansatoruu)
+<a href="https://github.com/alfansatoruu">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=3000&pause=1200&color=D1A33A&center=true&vCenter=true&width=800&height=80&lines=PLAYER+ALVAN;IT+Support+%7C+Developer+Aplikasi;Press+START+to+continue..." alt="Player Alvan" />
+</a>
 
 ![Level](https://img.shields.io/badge/LEVEL-S1%20Graduate-D1A33A?style=for-the-badge&labelColor=132F4C)
 ![Class](https://img.shields.io/badge/CLASS-Developer-132F4C?style=for-the-badge&labelColor=D1A33A)
@@ -43,6 +43,12 @@ Halo, saya **Alvan**, lulusan **S1 Ilmu Komputer (Sistem Cerdas)**. Perjalanan s
 🧠 AI / CNN     [██████████████░░░░░░]  70%
 🎮 Game Dev     [████████████░░░░░░░░]  60%
 ```
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=alfansatoruu&show_icons=true&hide_border=false&bg_color=132F4C&title_color=D1A33A&icon_color=D1A33A&text_color=FFFFFF&border_color=D1A33A" alt="GitHub Stats" />
+
+</div>
 
 ---
 
