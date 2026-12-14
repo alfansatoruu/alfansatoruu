@@ -44,12 +44,6 @@ Halo, saya **Alvan**, lulusan **S1 Ilmu Komputer (Sistem Cerdas)**. Perjalanan s
 🎮 Game Dev     [████████████░░░░░░░░]  60%
 ```
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=alfansatoruu&show_icons=true&hide_border=false&bg_color=132F4C&title_color=D1A33A&icon_color=D1A33A&text_color=FFFFFF&border_color=D1A33A" alt="GitHub Stats" />
-
-</div>
-
 ---
 
 ## 🎒 Inventory (Tech Stack)
