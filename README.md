@@ -23,17 +23,6 @@
 | **Base Camp** | Mataram, NTB 🏝️ |
 | **Hobi** | Membuat game 3D dengan Unity 🎮 |
 
-### 📖 Lore
-
-Halo, saya **Alvan**, lulusan **S1 Ilmu Komputer (Sistem Cerdas)**. Perjalanan saya diisi dengan:
-
-- 💻 Membangun aplikasi **mobile** dan **website** untuk klien
-- 🛠️ Menangani **IT Support**: troubleshooting Windows dan Wi-Fi, perbaikan perangkat keras, printer dan scanner
-- 🧠 *Final boss* kuliah: skripsi komparasi arsitektur **CNN** untuk klasifikasi tanaman liar berkhasiat obat berbasis mobile
-- 🎮 Senang eksplorasi pembuatan game 3D dengan **Unity**
-
----
-
 ## 📊 Player Stats
 
 ```text
