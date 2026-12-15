@@ -10,19 +10,6 @@
 
 </div>
 
----
-
-## 🎮 Character Sheet
-
-| 🧙 Atribut | 📜 Detail |
-| :-- | :-- |
-| **Nama Karakter** | Alvan |
-| **Class** | App Developer & IT Support |
-| **Guild** | Universitas Bumigora (2022–2026) |
-| **Spesialisasi** | Sistem Cerdas |
-| **Base Camp** | Mataram, NTB 🏝️ |
-| **Hobi** | Membuat game 3D dengan Unity 🎮 |
-
 ## 📊 Player Stats
 
 ```text
