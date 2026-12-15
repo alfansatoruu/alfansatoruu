@@ -55,15 +55,6 @@
 
 ---
 
-## 🏆 Achievements
-
-- 🥇 **Graduated**: S1 Ilmu Komputer, Universitas Bumigora
-- 🧠 **Boss Defeated**: Skripsi CNN klasifikasi tanaman obat
-- 🛠️ **Fixer**: Troubleshooting Windows, Wi-Fi, printer dan scanner
-- 📱 **Client Quest Cleared**: Aplikasi mobile dan web untuk klien nyata
-
----
-
 ## 📫 Join My Party
 
 <div align="center">
