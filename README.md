@@ -7,6 +7,7 @@
 ![Level](https://img.shields.io/badge/LEVEL-S1%20Graduate-D1A33A?style=for-the-badge&labelColor=132F4C)
 ![Class](https://img.shields.io/badge/CLASS-Developer-132F4C?style=for-the-badge&labelColor=D1A33A)
 ![Status](https://img.shields.io/badge/STATUS-Open%20to%20Work-2ea043?style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Kunjungi%20Website-D1A33A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=132F4C)](https://portfolio-indol-delta-76.vercel.app/)
 
 </div>
 
